@@ -1,0 +1,35 @@
+
+DATABASE TROUBLESHOOTING GUIDE
+
+Problem: Database connection failed
+
+Possible Causes:
+
+1. Database server is not running.
+2. Incorrect database username or password.
+3. Database port is blocked by firewall.
+4. Network connectivity problem.
+5. Maximum database connections reached.
+
+Troubleshooting Steps:
+
+1. Check database service status.
+2. Verify database credentials.
+3. Check database port configuration.
+4. Test network connectivity.
+5. Check active database connections.
+
+Example Linux command:
+
+systemctl status postgresql
+
+Example connectivity test:
+
+nc -zv localhost 5432
+
+Prevention:
+
+1. Monitor database availability.
+2. Configure connection pooling.
+3. Monitor database connection limits.
+4. Maintain secure credentials.

@@ -1,0 +1,37 @@
+
+DOCKER TROUBLESHOOTING GUIDE
+
+Problem: Docker container keeps restarting
+
+Possible Causes:
+
+1. Application crashes inside container.
+2. Incorrect Docker command.
+3. Missing environment variables.
+4. Container memory limit reached.
+5. Incorrect application configuration.
+
+Troubleshooting Steps:
+
+1. Check container status.
+2. Inspect container logs.
+3. Verify environment variables.
+4. Check container memory usage.
+5. Inspect Docker configuration.
+
+Useful commands:
+
+docker ps -a
+
+docker logs CONTAINER_ID
+
+docker inspect CONTAINER_ID
+
+docker stats
+
+Prevention:
+
+1. Configure health checks.
+2. Monitor container resources.
+3. Validate environment variables.
+4. Use proper restart policies.
